@@ -1,0 +1,22 @@
+import random
+
+# Generate a random list of numbers
+random_list = [random.randint(1, 100) for _ in range(10)]
+
+# Shuffle the list
+random.shuffle(random_list)
+
+# Print the sorted list
+print(sorted(random_list))
+
+# Generate a random password
+password = ''.join(random.choice('abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789!@#$%^&*') for _ in range(8))
+print(password)
+
+# Flip a coin
+coin = random.choice(['Heads', 'Tails'])
+print(coin)
+
+# Roll a dice
+dice_roll = random.randint(1, 6)
+print(dice_roll)
